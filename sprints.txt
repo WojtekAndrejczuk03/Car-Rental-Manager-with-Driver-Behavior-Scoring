@@ -6,7 +6,7 @@ Zobowiązanie z poprzednich zajęć: tak – zrobione
 
 [Błażej Kłoda]
 
-Zrobiłem/zrobiłam:
+Zrobiłem:
 - Listę parametrów branych pod uwagę w dataset
 - Plik wczytywanie.ipynb
 
@@ -16,7 +16,7 @@ Na następne zajęcia zrobię: ...
 
 [Wojciech Andrejczuk]
 
-Zrobiłem/zrobiłam:
+Zrobiłem:
 - Plik generate_dataset.py, który generuje sztucznie utworzony dataset
 - Uzupełniłem kartę tematu
 
@@ -38,7 +38,7 @@ Zobowiązanie z poprzednich zajęć: tak – zrobione
 
 [Błażej Kłoda]
 
-Zrobiłem/zrobiłam:
+Zrobiłem:
 - Dodałem bazę SQLite i zimportowałem do niej wynajmy z CSV
 - Dodałem szkielet strony w pliku frontend/index.html
 - Połączyłem panel z API
@@ -50,28 +50,17 @@ Na następne zajęcia zrobię: ...
 
 [Wojciech Andrejczuk]
 
-Zrobiłem/zrobiłam:
-- Dodałem plik requirements.txt z bibliotekami projektu i .gitignore
-- Napisałem trening modelu (regresja logistyczna) i porównanie z metodą bazową,
-  walidacja GroupKFold po kierowcach: model ROC AUC 0,73, metoda bazowa 0,59,
-  zgodność oceny z prawdziwą agresywnością (Spearman) 0,80, czyli wszystkie
-  kryteria z karty spełnione
-- Dodałem ocenę kierowcy 0–100, styl jazdy (spokojny / normalny / agresywny)
-  i wycenę wynajmu (stawka bazowa × mnożnik)
-- Napisałem API w FastAPI, które łączy bazę z modelem i daje panelowi dane
-  o kierowcach, historię wynajmów, podsumowanie i wycenę
-- Dodałem skrypty run.sh i run.bat, które jedną komendą uruchamiają cały system
-- Poprawiłem kartę tematu (źródło danych, role) i dodałem szybki start do README
-- Poprawiłem zgodność bazy z Pythonem 3.9
+Zrobiłem:
+- Napisałem trening modelu i porównanie z metodą bazową (AUC 0,73 wobec 0,59,
+  Spearman 0,80, kryteria z karty spełnione)
+- Dodałem ocenę kierowcy 0–100, styl jazdy i wycenę
+- Napisałem API w FastAPI łączące bazę z modelem
+- Dodałem skrypty run.sh i run.bat oraz requirements.txt
 
 Na następne zajęcia zrobię:
-- Porównanie kilku modeli (regresja logistyczna, las losowy, gradient boosting)
-- Ocenę kierowcy liczoną tylko z cech stylu jazdy, żeby typ auta i obszar jazdy
-  nie wpływały na cenę
-- Import nowych wynajmów z pliku CSV przez API
-- Wyjaśnienie ceny: które cechy jazdy najbardziej podniosły lub obniżyły ocenę
-- Testy oceny, wyceny i API
-- Roboczą dokumentację po polsku
+- Ocenę liczoną tylko ze stylu jazdy
+- Import CSV przez API, testy i dokumentację
+- Porównanie kilku modeli i wyjaśnienie ceny
 
 
 
@@ -92,7 +81,7 @@ domknięty, brak dokumentacji po angielsku
 
 [Błażej Kłoda]
 
-Zrobiłem/zrobiłam: ...
+Zrobiłem: ...
 
 Na następne zajęcia zrobię: ...
 
@@ -100,7 +89,7 @@ Na następne zajęcia zrobię: ...
 
 [Wojciech Andrejczuk]
 
-Zrobiłem/zrobiłam:
+Zrobiłem:
 - Poprawiłem model po uwagach prowadzącego: ocena zależy tylko od stylu
   jazdy, nie od obszaru (AUC 0,73, Spearman 0,89)
 - Dodałem widok floty i import CSV w panelu
